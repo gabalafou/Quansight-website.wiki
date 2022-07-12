@@ -11,7 +11,7 @@ Whether you're creating, editing or deleting content, the workflow is the same.
 1. Subscribe to Slack channel `#vercel-notifications` if you are not already subscribed.
 2. Once your content changes are approved, click Publish button in Storyblok. This will kick off a Vercel deploy with your content changes against the git `develop` branch.
 3. Look for deployment notifications in Slack.
-4. Visit the Vercel preview URL that was pasted in Slack to review and double-check your changes.
+4. Visit the Vercel preview URL that was sent to the Slack channel to review and double-check your changes.
 
 ## Production
 
