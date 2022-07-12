@@ -1,3 +1,5 @@
+Whether you're creating, editing or deleting content, the workflow is the same.
+
 ## Development
 
 1. Make your changes in Storyblok space `labs-clone`.
