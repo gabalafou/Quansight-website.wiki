@@ -3,7 +3,7 @@ Whether you're creating, editing or deleting content, the workflow is the same.
 ## Development
 
 1. Make your changes in Storyblok space `labs-clone`. You will be able to see your changes as you make them in the Storyblok editor iframe preview. (You no longer have multiple different preview URLs to choose from; there is only one and it points to the latest code on the git `develop` branch.)
-2. Save your changes. Saving your changes allows you to preview them outside of the Storyblok editor iframe preview, though it is not strictly necessary to do so.
+2. Save your changes. Saving your changes allows you to preview them outside of the Storyblok editor iframe preview (though previewing them outside of the Storyblok editor is not strictly necessary).
 3. Get your changes approved/reviewed if necessary.
 
 ## Staging
