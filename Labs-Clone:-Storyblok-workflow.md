@@ -1,6 +1,6 @@
 ## Development
 
-1. Make your changes in Storyblok.
+1. Make your changes in Storyblok space `labs-clone`.
 2. Save them. Saving your changes allows you to preview them outside of the Storyblok iframe preview editor, though it is not strictly necessary to do so.
 3. Get your changes approved/reviewed if necessary.
 
