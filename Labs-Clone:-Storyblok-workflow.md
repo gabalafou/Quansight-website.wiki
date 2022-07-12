@@ -17,4 +17,5 @@ Whether you're creating, editing or deleting content, the workflow is the same.
 
 1. When you want your changes to go to the live production site, coordinate with the dev team to open a merge PR to the git main branch.
 2. When the Vercel GitHub app comments on the merge PR with a preview URL, visit that preview URL to check your changes.
+3. If it all looks good, coordinate with the dev team to merge the PR to `main`.
 3. Once that PR is merged to main, wait for the production build to finish deploying (check Slack channel for notifications), then check your changes against the live site (e.g., https://labs-clone.vercel.app/). You may need to clear your browser's cache before you can see your changes.
